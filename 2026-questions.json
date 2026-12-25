@@ -1,12 +1,11 @@
 {
-	"Name a Disney princess":[["Snow White",5],["Cinderella",4],["Jasmine",3],["Ariel",2],["Belle",1]],
-	"Other than Buzz and Woody, name a character from Toy Story 1 or 2":[["Jesse",5],["Rex",4],["Bullseye",3],["Slinky Dog",2],["Mr. Potato Head",1]],
-	"Name one of Mickey's pals":[["Minnie Mouse",5],["Donald Duck",4],["Goofy",3],["Pluto",2],["Daisy Duck",1]],
-	"Name a male Disney movie character":[["Aladdin",5],["Simba",4],["Beast",3],["Hercules",2],["Tarzan",1]],
-	"Name a Disney that makes you cry":[["Bambi",5],["Lion King",4],["Toy Story",3],["Dumbo",2],["Tarzan",1]],
-	"Name a country from EPCOT's World Showcase":[["China",5],["France",4],["United Kingdrom",3],["Japan",2],["Mexico",1]],
-	"Other than Pooh, name a character from Winnie the Pooh":[["Tigger",5],["Piglet",4],["Eeyore",3],["Rabbit",2],["Christopher Robin",1]],
-	"Name a Disney villain":[["Maleficent",5],["Jafar",4],["Scar",3],["Ursula",2],["Cruella de Vil",1]],
-	"Name a popular ride at Disney's Magic Kingdom":[["Space Mountain",5],["It's a Small World",4],["Pirates of the Caribbean",3],["Dumbo, the Flying Elephant",2],["Mad Tea Party",1]],
-	"Name a popular Disney sidekick":[["Genie",5],["Mushu",4],["Sebastian",3],["Timon",2],["Pumbaa",1]]
+	"Name a house you never want to be in":[["Haunted House",27],["Jail/Big House",11],["Doghouse",8],["Small House",7],["Glass House",6],["Cat House",5],["Outhouse",5]],
+	"Name something associated with vampires":[["Twilight",27],["Jail/Big House",11],["Doghouse",8],["Small House",7],["Glass House",6],["Cat House",5],["Outhouse",5]],
+	"Other than feet, name something that runs":[["Water/Toilet",37],["Engine/Car",24],["Refridgerator",10],["Nose",8],["Pantyhose",8],["Clock",3]],
+	"Name something specific about Mickey Mouse that other mice might make fun of":[["Gigantic Ears",36],["Clothes/Gloves",29],["Voice/Laugh",19],["His Huge Feet",3],["BFFs with a Duck",3],["Honker/Big Nose",3]],
+	"":[["",0],["",0],["",0],["",0],["",0],["",0],["",0],["",0],["",0]],
+	"":[["",0],["",0],["",0],["",0],["",0],["",0],["",0],["",0],["",0]],
+	"":[["",0],["",0],["",0],["",0],["",0],["",0],["",0],["",0],["",0]],
+	"":[["",0],["",0],["",0],["",0],["",0],["",0],["",0],["",0],["",0]],
+	"":[["",0],["",0],["",0],["",0],["",0],["",0],["",0],["",0],["",0]],
 }
